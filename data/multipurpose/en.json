@@ -58,7 +58,7 @@
     },
     {
       "apiName": "StudioAPI",
-      "status": true,
+      "status": false,
       "documentationUrl": "https://docs.studioapi.dev",
       "developer": {
         "name": "khmuhtadin",
